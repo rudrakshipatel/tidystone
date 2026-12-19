@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidystone support</title>
+<meta name="claude:search" content="The support page for Tidystone, a Mac app that tidies folders. It gives an email to write to and short answers to common questions about undo, duplicates, the free trial, restoring a purchase and privacy. A plain help page with a pebble cairn at the top.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7eee9,#21151a);--card:light-dark(#fff9f6,#2c1c22);--ink:light-dark(#2a1a20,#f3e6e0);--soft:light-dark(#6b5a5f,#c9b5b5);--head:light-dark(#5d102a,#e7a3b3);--accent:light-dark(#334e3e,#8db59b);--line:light-dark(#e6d2c9,#3e2830);--band:light-dark(#e7d1c7,#1a1014)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:ui-serif,"New York",Georgia,serif;color:var(--head);font-weight:600}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 14px}
+h2{font-size:25px;line-height:1.2;margin:44px 0 6px}
+p{max-width:68ch;margin:8px 0}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+header{background:var(--band)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;padding-block:56px 40px}
+.top p{margin:0;color:var(--soft)}
+.lead{font-size:20px;color:var(--ink)!important;margin-bottom:10px!important}
+.mark{width:150px;height:auto}
+.mail{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:-22px 0 8px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}
+.mail b{font-family:ui-serif,"New York",Georgia,serif;font-size:20px;color:var(--head)}
+.mail a{font-size:19px;font-weight:600}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px;min-height:28px}
+details p{color:var(--ink)}
+footer{margin-top:56px;padding:28px 0 48px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+@media(max-width:700px){.top{grid-template-columns:1fr}.mark{width:96px;order:-1}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap top">
+<div>
+<h1>Tidystone support</h1>
+<p class="lead">Stuck, or something not working as you'd expect? Write to me and I'll get back to you.</p>
+<p>Tidystone is a Mac app that suggests where the files in a messy folder belong, and moves them only when you approve. It needs macOS 15 or later.</p>
+</div>
+<svg class="mark" viewBox="0 0 26 24" role="img" aria-label="Tidystone's cairn of four pebbles">
+<ellipse cx="13" cy="20" rx="11" ry="3.6" fill="#334e3e"/>
+<ellipse cx="13" cy="13.6" rx="8" ry="3.2" fill="#c47a72"/>
+<ellipse cx="13.6" cy="7.8" rx="5.4" ry="2.8" fill="#8b2d46"/>
+<ellipse cx="13" cy="3" rx="2.8" ry="1.9" fill="#5d102a"/>
+</svg>
+</div>
+</header>
+
+<main class="wrap">
+<div class="mail"><b>Email</b><a href="mailto:rudrakshi1509@gmail.com">rudrakshi1509@gmail.com</a><span style="color:var(--soft)">Tell me your Mac's macOS version and what happened.</span></div>
+
+<h2>Organizing</h2>
+<details><summary>How do I start?</summary><p>Open Tidystone and click Add a Folder… (Downloads is a good first choice), or drag a folder onto the Files page. Tidystone reads it and lists suggestions in the Review Center. Approve the ones you like, then click Preview &amp; Apply. Nothing moves until you apply.</p></details>
+<details><summary>Will Tidystone delete my files?</summary><p>No. Tidystone never deletes files. It only moves and renames them when you approve, and duplicates are moved into a folder instead of being removed.</p></details>
+<details><summary>How do I undo a change?</summary><p>Open Activity in the sidebar, pick the batch and click Undo…. Files go back where they were. A file you changed or moved yourself since is left as it is.</p></details>
+<details><summary>Where did my duplicates go?</summary><p>Into a folder called “Tidystone Duplicates” inside the folder they came from. Check them there and delete them yourself if you don't need them. You can change the folder's name in Settings › General.</p></details>
+<details><summary>Why were some files left alone?</summary><p>Tidystone skips files changed in the last minute (they may still be in use), files that are stored only in iCloud and not downloaded, and app libraries, software projects and packages, so it never breaks them.</p></details>
+<details><summary>What does document reading do?</summary><p>It's off until you turn it on in Settings › Privacy. Tidystone then reads the start of documents on your Mac to tell invoices, receipts and other kinds apart. It keeps only what it works out, never the text, and Forget Analysis… deletes it all.</p></details>
+<details><summary>Can it sort my Photos library?</summary><p>Window › Photos Library suggests an album for each month of photos that aren't in an album yet. macOS asks first. Tidystone makes only the albums you tick and never changes, moves or deletes photos.</p></details>
+
+<h2>Free trial and purchase</h2>
+<details><summary>How does the free trial work?</summary><p>Click Unlock Tidystone… and choose Start 7-Day Free Trial. It's free, and nothing is charged when it ends. After 7 days, organizing is locked until you unlock Tidystone for life with a one-time purchase. There's no subscription.</p></details>
+<details><summary>I bought Tidystone but it's locked</summary><p>Choose Tidystone › Restore Purchases, signed in to the same Apple Account you bought it with. On another Mac, the same works.</p></details>
+<details><summary>How do I get a refund?</summary><p>Apple handles payments and refunds. Request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></details>
+
+<h2>Account and privacy</h2>
+<details><summary>Do I need an account?</summary><p>No. An account is optional and only keeps two preferences the same on your Macs. Your files and their names never leave your Mac.</p></details>
+<details><summary>How do I delete my account?</summary><p>Open Settings › Account and click Delete Account. Your account, preferences and list of Macs are deleted straight away.</p></details>
+<p style="margin-top:24px">Read the full <a href="privacy.html">privacy policy</a>.</p>
+</main>
+
+<footer><div class="wrap">Tidystone · © 2026 Rudrakshi Patel · <a href="privacy.html">Privacy policy</a></div></footer>
+</body>
+</html>
